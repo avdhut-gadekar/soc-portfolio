@@ -19,7 +19,7 @@ Hands-on SOC, Incident Response, Network Analysis, and Threat Hunting labs using
 
 ## 1. EternalBlue (MS17-010) → Meterpreter → WannaCry Simulation
 
-📝 **Medium Blog:** `[Paste Medium link here]`
+📝 **Medium Blog:** https://medium.com/@avdhutgadekar77/comprehensive-cyber-attack-simulation-eternalblue-ms17-010-post-exploitation-enumeration-and-f7c76f1d14d6
 
 - **Environment:** Kali Linux (`10.0.2.15`) → Windows 7 SP1 x64 (`10.0.2.3`) — isolated VirtualBox lab
 - **Tools:** Nmap, Metasploit Framework, Meterpreter
@@ -30,7 +30,9 @@ Performed full attack lifecycle: Nmap identified SMB port `445/tcp`, exploited M
 
 ### Evidence
 <img width="960" height="1078" alt="Execution (1)" src="https://github.com/user-attachments/assets/f00d5d99-7d10-46a2-968c-f14c52708def" />
+
 <img width="1917" height="1078" alt="Execution (3)" src="https://github.com/user-attachments/assets/9a027151-87ad-4d40-83b1-dfeadb77ccc6" />
+
 <img width="1913" height="1077" alt="Execution (4)" src="https://github.com/user-attachments/assets/5202e597-b03e-4c3d-beec-94112da200f8" />
 <img width="1917" height="1078" alt="Execution (5)" src="https://github.com/user-attachments/assets/7e12cb25-29e9-46c1-8cb9-528c8f67fbe3" />
 <img width="1917" height="1078" alt="Execution (6)" src="https://github.com/user-attachments/assets/0b9f8509-beb3-41fb-a560-10300d2c8fd6" />
@@ -228,6 +230,7 @@ Triaged two synthetic phishing `.eml` samples:
 
 ### Evidence
 <img width="1917" height="1077" alt="Screenshot 2026-12-24 141057" src="https://github.com/user-attachments/assets/041cc1ae-fc0f-4df2-992d-c6c92c5385c9" />
+
 <img width="1917" height="1015" alt="Screenshot 2026-12-24 141347" src="https://github.com/user-attachments/assets/6b3596bb-8613-4eef-b974-dd68335456e3" />
 <img width="908" height="357" alt="Screenshot 2026-12-24 123400" src="https://github.com/user-attachments/assets/4b97cf4b-dab7-4a7e-a0cb-dc402e440471" />
 <img width="807" height="181" alt="Screenshot 2026-12-24 124332" src="https://github.com/user-attachments/assets/8c74e6b8-f973-4aa6-be51-0cd5ca2dd3c4" />
@@ -246,5 +249,3 @@ Triaged two synthetic phishing `.eml` samples:
 
 
 
-  - attack.t1190
-```
