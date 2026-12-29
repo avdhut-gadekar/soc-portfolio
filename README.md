@@ -55,7 +55,7 @@ Performed full attack lifecycle: Nmap identified SMB port `445/tcp`, exploited M
 
 ## 2. FTP Misconfiguration → Website Defacement
 
-📝 **Medium Blog:** `[Paste Medium link here]`
+📝 **Medium Blog:** `https://medium.com/@avdhutgadekar77/ftp-misconfiguration-leading-to-website-defacement-lab-walkthrough-soc-remediation-6cb35e345c84`
 
 - **Environment:** Linux VM running `vsftpd` + web server
 - **Tools:** `apt`, `vsftpd`, FTP client, browser
@@ -84,7 +84,7 @@ Configured `vsftpd` with `anonymous_enable=YES`, `write_enable=YES`, and `anon_u
 
 ## 3. Network Packet Analysis with Wireshark
 
-📝 **Medium Blog:** `[Paste Medium link here]`
+📝 **Medium Blog:** ``
 
 - **Environment:** Windows host (`10.95.150.68`), DNS `10.95.150.64`
 - **Tools:** Wireshark, Nmap, Python HTTP server, PowerShell/curl
@@ -115,7 +115,7 @@ Captured live loopback and Wi-Fi traffic in Wireshark to detect:
 
 ## 4. Splunk BOTS v3 — Apache Struts2 RCE Investigation
 
-📝 **Medium Blog:** `[Paste Medium link here]`
+📝 **Medium Blog:** `https://medium.com/@avdhutgadekar77/splunk-bots-v3-incident-investigation-detecting-apache-struts2-rce-post-exploitation-from-ec03d34c52a6`
 
 - **Dataset:** Splunk BOTS v3 (`botsv3`, 1,944,092 events, 107 sourcetypes, Aug 2018)
 - **Tools:** Splunk Enterprise 10.4.2, SPL
@@ -210,7 +210,7 @@ tags:
 
 ## 5. Phishing Email Investigation & SOC Triage
 
-📝 **Medium Blog:** `[Paste Medium link here]`
+📝 **Medium Blog:** `https://medium.com/@avdhutgadekar77/phishing-email-investigation-soc-triage-header-analysis-base64-payload-decoding-ioc-c656f2696ac4`
 
 - **Tools:** Mozilla Thunderbird (Dark theme + Message Source), CyberChef (`From Base64`), SHA-256 file hash tool
 - **MITRE ATT&CK:** T1566, T1566.001, T1566.002, T1204, T1027, T1585.002
